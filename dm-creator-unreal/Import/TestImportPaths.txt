@@ -1,0 +1,3 @@
+Extra\gltf_samples\RiggedSimple\glTF\RiggedSimple.gltf
+Extra\gltf_samples\RiggedFigure\glTF\RiggedFigure.gltf
+Test\ghoul_gltf\scene.gltf

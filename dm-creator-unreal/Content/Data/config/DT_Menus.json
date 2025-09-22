@@ -1,0 +1,496 @@
+[
+	{
+		"Name": "joint_tool",
+		"Element_Keys": [
+			"play",
+			"stop",
+			"forward",
+			"skadabo"
+		],
+		"Layout_StartOpened": false,
+		"Layout_Style": [
+			{
+				"ForceOverwriteDefaults": false,
+				"Layout_Class": "BlueprintGeneratedClass'/RealityUI/Blueprints/RealityUI/Layouts/BP_RUI_Layout.BP_RUI_Layout_C'",
+				"Layout_Scale":
+				{
+					"X": 0.10000000149011612,
+					"Y": 0.10000000149011612,
+					"Z": 0.10000000149011612
+				},
+				"Pointer_Layout_Mode": "MovePointer",
+				"Pointer_AllowSelectAsClick": false,
+				"Pointer_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": -0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Pointer_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Pointer_Cone.RUI_Pointer_Cone'",
+				"Pointer_Mesh_Material": "MaterialInstanceConstant'/RealityUI/Materials/M_Pointer.M_Pointer'",
+				"Pointer_Mesh_Scale":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				},
+				"Pointer_Mesh_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Layout_Spacing": 100,
+				"BoxLayout_Horizontal": false,
+				"RadialLayout_HasCenterButton": false,
+				"RadialLayout_CenterButtonKeyOverwrite": "None",
+				"RadialLayout_ElementsPerCircle": 4,
+				"RadialLayout_Radius": 50,
+				"RadialLayout_RotateElements": false,
+				"GridLayout_ElementsPerRow": 1,
+				"GridLayout_RowHeight": 100,
+				"Element_Style": [
+					{
+						"ForceOverwriteDefaults": false,
+						"Element_Scale":
+						{
+							"X": 1,
+							"Y": 1,
+							"Z": 1
+						},
+						"Element_Mesh": "StaticMesh'/RealityUI/Geometry/RUI__Button_CenterSimple.RUI__Button_CenterSimple'",
+						"Element_Mesh_Material": "MaterialInstanceConstant'/RealityUI/Materials/MI_Button.MI_Button'",
+						"Element_Mesh_Color":
+						{
+							"B": 0,
+							"G": 0,
+							"R": 0,
+							"A": 0
+						},
+						"Element_Text_Mesh": "None",
+						"Element_Text_Color":
+						{
+							"B": 255,
+							"G": 255,
+							"R": 255,
+							"A": 0
+						},
+						"Element_Text_Scale":
+						{
+							"X": 1,
+							"Y": 1,
+							"Z": 1
+						},
+						"Element_Symbol_Mesh": "None",
+						"Element_Symbol_Color":
+						{
+							"B": 0,
+							"G": 0,
+							"R": 0,
+							"A": 0
+						},
+						"Element_Symbol_Scale":
+						{
+							"X": 1,
+							"Y": 1,
+							"Z": 1
+						},
+						"Element_Background_Mesh": "None",
+						"Element_Background_Mesh_Material": "None",
+						"Element_Background_Mesh_Color":
+						{
+							"B": 0,
+							"G": 0,
+							"R": 0,
+							"A": 0
+						},
+						"Slider_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Slider2D_Simple.RUI_Slider2D_Simple'",
+						"Slider_Material": "MaterialInstanceConstant'/RealityUI/Materials/MI_Button_Grey.MI_Button_Grey'",
+						"Slider_TopMesh": "None",
+						"Animation_OnSelected": "None",
+						"Animation_OnSelected_Multiplier": 0,
+						"Animation_OnClicked": "None",
+						"Animation_OnClicked_Multiplier": 0,
+						"Animation_OnOpen": "None",
+						"Animation_OnClose": "None"
+					}
+				],
+				"Layout_GridSize":
+				{
+					"X": 0,
+					"Y": 0
+				}
+			}
+		]
+	},
+	{
+		"Name": "animation_tool_1",
+		"Element_Keys": [
+			"skadabo",
+			"play",
+			"anotherone",
+			"joint_menu"
+		],
+		"Layout_StartOpened": false,
+		"Layout_Style": [
+			{
+				"ForceOverwriteDefaults": false,
+				"Layout_Class": "BlueprintGeneratedClass'/RealityUI/Blueprints/RealityUI/Layouts/BP_RUI_Layout.BP_RUI_Layout_C'",
+				"Layout_Scale":
+				{
+					"X": 0.10000000149011612,
+					"Y": 0.10000000149011612,
+					"Z": 0.10000000149011612
+				},
+				"Pointer_Layout_Mode": "MovePointer",
+				"Pointer_AllowSelectAsClick": false,
+				"Pointer_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": -0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Pointer_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Pointer_Cone.RUI_Pointer_Cone'",
+				"Pointer_Mesh_Material": "MaterialInstanceConstant'/RealityUI/Materials/M_Pointer.M_Pointer'",
+				"Pointer_Mesh_Scale":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				},
+				"Pointer_Mesh_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Layout_Spacing": 100,
+				"BoxLayout_Horizontal": false,
+				"RadialLayout_HasCenterButton": false,
+				"RadialLayout_CenterButtonKeyOverwrite": "None",
+				"RadialLayout_ElementsPerCircle": 4,
+				"RadialLayout_Radius": 50,
+				"RadialLayout_RotateElements": false,
+				"GridLayout_ElementsPerRow": 1,
+				"GridLayout_RowHeight": 100,
+				"Element_Style": [],
+				"Layout_GridSize":
+				{
+					"X": 0,
+					"Y": 0
+				}
+			}
+		]
+	},
+	{
+		"Name": "hand_menu",
+		"Element_Keys": [
+			"settings",
+			"scene",
+			"skeleton",
+			"object"
+		],
+		"Layout_StartOpened": false,
+		"Layout_Style": [
+			{
+				"ForceOverwriteDefaults": false,
+				"Layout_Class": "BlueprintGeneratedClass'/RealityUI/Blueprints/RealityUI/Layouts/BP_RUI_Layout.BP_RUI_Layout_C'",
+				"Layout_Scale":
+				{
+					"X": 0.10000000149011612,
+					"Y": 0.10000000149011612,
+					"Z": 0.10000000149011612
+				},
+				"Pointer_Layout_Mode": "MoveLayout",
+				"Pointer_AllowSelectAsClick": true,
+				"Pointer_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": -0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Pointer_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Pointer_RotaryPlusBackplate.RUI_Pointer_RotaryPlusBackplate'",
+				"Pointer_Mesh_Material": "MaterialInstanceConstant'/RealityUI/Materials/M_Pointer.M_Pointer'",
+				"Pointer_Mesh_Scale":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				},
+				"Pointer_Mesh_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Layout_Spacing": 100,
+				"BoxLayout_Horizontal": false,
+				"RadialLayout_HasCenterButton": false,
+				"RadialLayout_CenterButtonKeyOverwrite": "None",
+				"RadialLayout_ElementsPerCircle": 4,
+				"RadialLayout_Radius": 50,
+				"RadialLayout_RotateElements": false,
+				"GridLayout_ElementsPerRow": 1,
+				"GridLayout_RowHeight": 100,
+				"Element_Style": [
+					{
+						"ForceOverwriteDefaults": false,
+						"Element_Scale":
+						{
+							"X": 1,
+							"Y": 1,
+							"Z": 1
+						},
+						"Element_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Button_DrawerWithOffset.RUI_Button_DrawerWithOffset'",
+						"Element_Mesh_Material": "MaterialInstanceConstant'/RealityUI/Materials/MI_Button.MI_Button'",
+						"Element_Mesh_Color":
+						{
+							"B": 242,
+							"G": 123,
+							"R": 119,
+							"A": 0
+						},
+						"Element_Text_Mesh": "None",
+						"Element_Text_Color":
+						{
+							"B": 255,
+							"G": 255,
+							"R": 255,
+							"A": 0
+						},
+						"Element_Text_Scale":
+						{
+							"X": 1,
+							"Y": 1,
+							"Z": 1
+						},
+						"Element_Symbol_Mesh": "None",
+						"Element_Symbol_Color":
+						{
+							"B": 0,
+							"G": 0,
+							"R": 0,
+							"A": 0
+						},
+						"Element_Symbol_Scale":
+						{
+							"X": 1,
+							"Y": 1,
+							"Z": 1
+						},
+						"Element_Background_Mesh": "None",
+						"Element_Background_Mesh_Material": "None",
+						"Element_Background_Mesh_Color":
+						{
+							"B": 0,
+							"G": 0,
+							"R": 0,
+							"A": 0
+						},
+						"Slider_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Slider2D_Simple.RUI_Slider2D_Simple'",
+						"Slider_Material": "MaterialInstanceConstant'/RealityUI/Materials/MI_Button_Grey.MI_Button_Grey'",
+						"Slider_TopMesh": "None",
+						"Animation_OnSelected": "None",
+						"Animation_OnSelected_Multiplier": 0,
+						"Animation_OnClicked": "None",
+						"Animation_OnClicked_Multiplier": 0,
+						"Animation_OnOpen": "None",
+						"Animation_OnClose": "None"
+					}
+				],
+				"Layout_GridSize":
+				{
+					"X": 0,
+					"Y": 0
+				}
+			}
+		]
+	},
+	{
+		"Name": "SettingsMode",
+		"Element_Keys": [
+			"settings",
+			"skeleton",
+			"forward",
+			"play"
+		],
+		"Layout_StartOpened": false,
+		"Layout_Style": [
+			{
+				"ForceOverwriteDefaults": false,
+				"Layout_Class": "BlueprintGeneratedClass'/RealityUI/Blueprints/RealityUI/Layouts/BP_RUI_Layout.BP_RUI_Layout_C'",
+				"Layout_Scale":
+				{
+					"X": 0.10000000149011612,
+					"Y": 0.10000000149011612,
+					"Z": 0.10000000149011612
+				},
+				"Pointer_Layout_Mode": "MovePointer",
+				"Pointer_AllowSelectAsClick": false,
+				"Pointer_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": -0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Pointer_Mesh": "StaticMesh'/RealityUI/Geometry/RUI_Pointer_Cone.RUI_Pointer_Cone'",
+				"Pointer_Mesh_Material": "MaterialInstanceConstant'/RealityUI/Materials/M_Pointer.M_Pointer'",
+				"Pointer_Mesh_Scale":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				},
+				"Pointer_Mesh_Offset":
+				{
+					"Rotation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0,
+						"W": 1
+					},
+					"Translation":
+					{
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"Scale3D":
+					{
+						"X": 1,
+						"Y": 1,
+						"Z": 1
+					}
+				},
+				"Layout_Spacing": 100,
+				"BoxLayout_Horizontal": false,
+				"RadialLayout_HasCenterButton": false,
+				"RadialLayout_CenterButtonKeyOverwrite": "None",
+				"RadialLayout_ElementsPerCircle": 4,
+				"RadialLayout_Radius": 50,
+				"RadialLayout_RotateElements": false,
+				"GridLayout_ElementsPerRow": 1,
+				"GridLayout_RowHeight": 100,
+				"Element_Style": [],
+				"Layout_GridSize":
+				{
+					"X": 0,
+					"Y": 0
+				}
+			}
+		]
+	}
+]

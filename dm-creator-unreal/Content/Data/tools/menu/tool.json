@@ -1,0 +1,43 @@
+[
+  {
+    "info": {
+      "name": "menu_tool",
+      "desc": "change world state, set options.",
+      "author": "dm",
+      "version": "1.0",
+      "dual_handed": false
+    },
+    "ui": [
+      {
+        "name": "main",
+        "theme": { "uri": "rui/default/theme.json" },
+        "layout": { "uri": "rui/default/layout.json" },
+        "panel": {
+          "header": false
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "name": "open menu",
+        "action": "actions/application/open_menu",
+        "type": "boolean/float/vec2/vec3",
+        "default_key": "B"
+      }
+    ],
+    "actions": [
+      {
+        "name": "open_menu",
+        "logic": "menu/open_menu",
+        "params": [ { "value": true } ]
+      }
+    ],
+    "logic": [
+      {
+        "name": "menu/open_menu",
+        "param1": true,
+        "code": "dmapp.open_menu(_param1_)"
+      }
+    ]
+  }
+]

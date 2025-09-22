@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "SCIPR",
+	"Description": "Spatial Computing Input Playback Record system",
+	"Category": "Other",
+	"CreatedBy": "Alex Demets",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SCIPR",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

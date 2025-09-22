@@ -1,0 +1,48 @@
+{
+    "import_paths": [
+        {
+            "name": "Import",
+            "group": "Import/Custom",
+            "dir": "",
+            "isAbsolute": true
+        },
+        {
+            "name": "TestImport",
+            "group": "Import/Custom",
+            "dir": "",
+            "isAbsolute": true
+        },
+        {
+            "name": "SculptrVR",
+            "group": "Import/SculptrVR",
+            "dir": "",
+            "isAbsolute": true
+        },
+        {
+            "name": "Oculus Medium",
+            "group": "Import/Medium",
+            "dir": "",
+            "isAbsolute": true
+        },
+        {
+            "name": "Google Blocks",
+            "group": "Import/Blocks",
+            "dir": "",
+            "isAbsolute": true
+        },
+        {
+            "name": "Tiltbrush",
+            "group": "Import/Tiltbrush",
+            "dir": "",
+            "isAbsolute": true
+        }
+    ],
+    "export_paths": [
+        {
+            "name": "Export",
+            "group": "Export/Custom",
+            "dir": "",
+            "isAbsolute": true
+        }
+    ]
+}

@@ -1,0 +1,1 @@
+don't forget irrxml.lib and zlibstatic.lib

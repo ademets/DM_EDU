@@ -1,0 +1,339 @@
+{
+	"actions": [
+		{
+			"name": "/actions/main/in/controllerleft",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/controllerright",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special1",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special2",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special3",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special4",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special5",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special6",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special7",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/special8",
+			"type": "pose",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/skeletonleft",
+			"type": "skeleton",
+			"skeleton": "/skeleton/hand/left",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/skeletonright",
+			"type": "skeleton",
+			"skeleton": "/skeleton/hand/right",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/out/vibrateleft",
+			"type": "vibration",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/out/vibrateright",
+			"type": "vibration",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/open_console",
+			"type": "boolean",
+			"requirement": "optional"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_PrimaryAction",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_Grab",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_Select",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_RUI_Press",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_RUI_ModeMenu",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_RUI_ToolPicker",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_RUI_ToolMenu_Show",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_RUI_ToolMenu_Click",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_PrimaryAction",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/Dm_Right_Grab",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_RUI_Press",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_RUI_ModeMenu",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_RUI_ToolPicker",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_RUI_ToolMenu_Show",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_RUI_ToolMenu_Click",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Options",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Mode",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_ModeChange",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_OptionsPress",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Trigger_Left",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Trigger_Right",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Select",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Left",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Right",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Next",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Previous",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_ChangeLevel",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Grab_Left",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Grab_Right",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Left_ButtonX",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/RUI_Right_ButtonA",
+			"type": "boolean"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_PrimaryActionStrength axis",
+			"type": "vector1"
+		},
+		{
+			"name": "/actions/main/in/DM_Left_Controller_Thumbstick_X,DM_Left_Controller_Thumbstick_Y X Y_axis2d",
+			"type": "vector2"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_PrimaryActionStrength axis",
+			"type": "vector1"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_Controller_ThumbstickLeft axis",
+			"type": "vector1"
+		},
+		{
+			"name": "/actions/main/in/DM_Right_Controller_Thumbstick_X,DM_Right_Controller_Thumbstick_Y X Y_axis2d",
+			"type": "vector2"
+		},
+		{
+			"name": "/actions/main/in/RUI_Thumbstick_Left_X,RUI_Thumbstick_Left_Y X Y_axis2d",
+			"type": "vector2"
+		}
+	],
+	"action_sets": [
+		{
+			"name": "/actions/main",
+			"usage": "leftright"
+		}
+	],
+	"default_bindings": [
+		{
+			"controller_type": "knuckles",
+			"binding_url": "knuckles.json"
+		},
+		{
+			"controller_type": "vive_controller",
+			"binding_url": "vive_controller.json"
+		},
+		{
+			"controller_type": "vive_cosmos_controller",
+			"binding_url": "vive_cosmos_controller.json"
+		},
+		{
+			"controller_type": "oculus_touch",
+			"binding_url": "oculus_touch.json"
+		},
+		{
+			"controller_type": "holographic_controller",
+			"binding_url": "holographic_controller.json"
+		},
+		{
+			"controller_type": "indexhmd",
+			"binding_url": "indexhmd.json"
+		},
+		{
+			"controller_type": "vive",
+			"binding_url": "vive.json"
+		},
+		{
+			"controller_type": "vive_pro",
+			"binding_url": "vive_pro.json"
+		},
+		{
+			"controller_type": "rift",
+			"binding_url": "rift.json"
+		},
+		{
+			"controller_type": "vive_tracker_camera",
+			"binding_url": "vive_tracker_camera.json"
+		},
+		{
+			"controller_type": "gamepad",
+			"binding_url": "gamepad.json"
+		}
+	],
+	"localization": [
+		{
+			"language_tag": "en_us",
+			"/actions/main/in/controllerleft": "Left Controller [Pose]",
+			"/actions/main/in/controllerright": "Right Controller [Pose]",
+			"/actions/main/in/special1": "Special 1 [Tracker]",
+			"/actions/main/in/special2": "Special 2 [Tracker]",
+			"/actions/main/in/special3": "Special 3 [Tracker]",
+			"/actions/main/in/special4": "Special 4 [Tracker]",
+			"/actions/main/in/special5": "Special 5 [Tracker]",
+			"/actions/main/in/special6": "Special 6 [Tracker]",
+			"/actions/main/in/special7": "Special 7 [Tracker]",
+			"/actions/main/in/special8": "Special 8 [Tracker]",
+			"/actions/main/in/skeletonleft": "Skeleton (Left)",
+			"/actions/main/in/skeletonright": "Skeleton (Right)",
+			"/actions/main/out/vibrateleft": "Haptic (Left)",
+			"/actions/main/out/vibrateright": "Haptic (Right)",
+			"/actions/main/in/open_console": "Open Console",
+			"/actions/main/in/DM_Left_PrimaryAction": "DM_Left_PrimaryAction",
+			"/actions/main/in/DM_Left_Grab": "DM_Left_Grab",
+			"/actions/main/in/DM_Left_Select": "DM_Left_Select",
+			"/actions/main/in/DM_Left_RUI_Press": "DM_Left_RUI_Press",
+			"/actions/main/in/DM_Left_RUI_ModeMenu": "DM_Left_RUI_ModeMenu",
+			"/actions/main/in/DM_Left_RUI_ToolPicker": "DM_Left_RUI_ToolPicker",
+			"/actions/main/in/DM_Left_RUI_ToolMenu_Show": "DM_Left_RUI_ToolMenu_Show",
+			"/actions/main/in/DM_Left_RUI_ToolMenu_Click": "DM_Left_RUI_ToolMenu_Click",
+			"/actions/main/in/DM_Right_PrimaryAction": "DM_Right_PrimaryAction",
+			"/actions/main/in/Dm_Right_Grab": "Dm_Right_Grab",
+			"/actions/main/in/DM_Right_RUI_Press": "DM_Right_RUI_Press",
+			"/actions/main/in/DM_Right_RUI_ModeMenu": "DM_Right_RUI_ModeMenu",
+			"/actions/main/in/DM_Right_RUI_ToolPicker": "DM_Right_RUI_ToolPicker",
+			"/actions/main/in/DM_Right_RUI_ToolMenu_Show": "DM_Right_RUI_ToolMenu_Show",
+			"/actions/main/in/DM_Right_RUI_ToolMenu_Click": "DM_Right_RUI_ToolMenu_Click",
+			"/actions/main/in/RUI_Options": "RUI_Options",
+			"/actions/main/in/RUI_Mode": "RUI_Mode",
+			"/actions/main/in/RUI_ModeChange": "RUI_ModeChange",
+			"/actions/main/in/RUI_OptionsPress": "RUI_OptionsPress",
+			"/actions/main/in/RUI_Trigger_Left": "RUI_Trigger_Left",
+			"/actions/main/in/RUI_Trigger_Right": "RUI_Trigger_Right",
+			"/actions/main/in/RUI_Select": "RUI_Select",
+			"/actions/main/in/RUI_Left": "RUI_Left",
+			"/actions/main/in/RUI_Right": "RUI_Right",
+			"/actions/main/in/RUI_Next": "RUI_Next",
+			"/actions/main/in/RUI_Previous": "RUI_Previous",
+			"/actions/main/in/RUI_ChangeLevel": "RUI_ChangeLevel",
+			"/actions/main/in/RUI_Grab_Left": "RUI_Grab_Left",
+			"/actions/main/in/RUI_Grab_Right": "RUI_Grab_Right",
+			"/actions/main/in/RUI_Left_ButtonX": "RUI_Left_ButtonX",
+			"/actions/main/in/RUI_Right_ButtonA": "RUI_Right_ButtonA",
+			"/actions/main/in/DM_Left_PrimaryActionStrength axis": "DM_Left_PrimaryActionStrength",
+			"/actions/main/in/DM_Left_Controller_Thumbstick_X,DM_Left_Controller_Thumbstick_Y X Y_axis2d": "DM_Left_Controller_Thumbstick",
+			"/actions/main/in/DM_Right_PrimaryActionStrength axis": "DM_Right_PrimaryActionStrength",
+			"/actions/main/in/DM_Right_Controller_ThumbstickLeft axis": "DM_Right_Controller_ThumbstickLeft",
+			"/actions/main/in/DM_Right_Controller_Thumbstick_X,DM_Right_Controller_Thumbstick_Y X Y_axis2d": "DM_Right_Controller_Thumbstick",
+			"/actions/main/in/RUI_Thumbstick_Left_X,RUI_Thumbstick_Left_Y X Y_axis2d": "RUI_Thumbstick_Left",
+			"/actions/main": "Main Game Actions"
+		}
+	]
+}

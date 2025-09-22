@@ -1,0 +1,167 @@
+{
+    "asset": {
+        "generator": "Modov11.2",
+        "version": "2.0"
+    },
+    "scene": 0,
+    "scenes": [
+        {
+            "nodes": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+            ]
+        }
+    ],
+    "nodes": [
+        {
+            "name": "Cube"
+        },
+        {
+            "name": "CubeRounded"
+        },
+        {
+            "name": "QuadSphere"
+        },
+        {
+            "name": "Cylinder"
+        },
+        {
+            "name": "Cone"
+        },
+        {
+            "name": "PlaneUp"
+        },
+        {
+            "name": "PlaneGround"
+        },
+        {
+            "name": "Sphere"
+        },
+        {
+            "name": "CoordinateSystem"
+        },
+        {
+            "name": "CoordinateSystem_Big"
+        },
+        {
+            "name": "Cube_Edged",
+            "mesh": 0
+        }
+    ],
+    "meshes": [
+        {
+            "primitives": [
+                {
+                    "indices": 1,
+                    "mode": 4,
+                    "material": 1,
+                    "attributes": {
+                        "POSITION": 0,
+                        "NORMAL": 2,
+                        "TEXCOORD_0": 3
+                    }
+                }
+            ]
+        }
+    ],
+    "buffers": [
+        {
+            "byteLength": 26568,
+            "uri": "AxisCube.bin"
+        }
+    ],
+    "bufferViews": [
+        {
+            "buffer": 0,
+            "byteLength": 8856
+        },
+        {
+            "buffer": 0,
+            "byteLength": 2952,
+            "byteOffset": 8856
+        },
+        {
+            "buffer": 0,
+            "byteLength": 8856,
+            "byteOffset": 11808
+        },
+        {
+            "buffer": 0,
+            "byteLength": 5904,
+            "byteOffset": 20664
+        }
+    ],
+    "accessors": [
+        {
+            "bufferView": 0,
+            "type": "VEC3",
+            "componentType": 5126,
+            "count": 738,
+            "min": [
+                -0.5,
+                0.0,
+                -0.5
+            ],
+            "max": [
+                0.625,
+                1.0499999523162842,
+                0.625
+            ]
+        },
+        {
+            "bufferView": 1,
+            "type": "SCALAR",
+            "componentType": 5125,
+            "count": 738
+        },
+        {
+            "bufferView": 2,
+            "type": "VEC3",
+            "componentType": 5126,
+            "count": 738
+        },
+        {
+            "bufferView": 3,
+            "type": "VEC2",
+            "componentType": 5126,
+            "count": 738
+        }
+    ],
+    "materials": [
+        {
+            "pbrMetallicRoughness": {
+                "metallicFactor": 0.5,
+                "roughnessFactor": 0.5
+            }
+        },
+        {
+            "name": "Default",
+            "emissiveFactor": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "alphaMode": "OPAQUE",
+            "doubleSided": false,
+            "pbrMetallicRoughness": {
+                "baseColorFactor": [
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "metallicFactor": 1.0,
+                "roughnessFactor": 1.0
+            }
+        }
+    ]
+}

@@ -1,0 +1,162 @@
+3/17/2020
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: FATAL EXCEPTION: main
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: Process: com.branedev.DancingMeshes, PID: 3924
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: java.lang.UnsatisfiedLinkError: dlopen failed: cannot locate symbol "fgets_unlocked" referenced by "/data/app/com.branedev.DancingMeshes-1/lib/arm64/libUE4.so"...
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at java.lang.Runtime.loadLibrary0(Runtime.java:989)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at java.lang.System.loadLibrary(System.java:1530)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at com.epicgames.ue4.GameActivity.<clinit>(GameActivity.java:6209)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at java.lang.Class.newInstance(Native Method)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.app.Instrumentation.newActivity(Instrumentation.java:1079)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:2572)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:2741)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.app.ActivityThread.-wrap12(ActivityThread.java)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:1478)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:102)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:154)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:6165)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit$MethodAndArgsCaller.run(ZygoteInit.java:886)
+03-17 16:38:41.091  3924  3924 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:776)
+03-17 16:38:41.096  1066  1549 W ActivityManager:   Force finishing activity com.branedev.DancingMeshes/com.epicgames.ue4.GameActivity
+
+excludeFromRecents="true"
+android.permission.WRITE_EXTERNAL_STORAGE
+android.permission.READ_EXTERNAL_STORAGE
+
+Compile / packaging fails with error message:
+Could not get unkown property 'ANDROID_BUILD_TOOLS_GRADLE_VERSION' for object of type org.gradle.api.internal.artifacts.dsl.dependencies.DefaultDependencyHandler.
+
+* commit (https://github.com/EpicGames/UnrealEngine/commit/42abe27add20290b9307eb1088be8dda22192a7f) added ANDROID_TOOLS_BUILD_GRADLE_VERSION
+* but generated gradle.properties (in [ProjectDir]\Intermediate\Android\arm64\gradle\) declares ANDROID_BUILD_TOOLS_GRADLE_VERSION
+BUILD and TOOLS are switched out in variable declaration.
+
+quick fix is adding following code via UPL file (ex: UPL_ANDROID.xml)
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:android="http://schemas.android.com/apk/res/android">
+  <gradleProperties>
+    <insert>
+    ANDROID_BUILD_TOOLS_GRADLE_VERSION=com.android.tools.build:gradle:3.5.3
+	</insert>
+  </gradleProperties>
+</root>
+
+then adding file via [project_name].Build.cs (here file is in same directory as ...Build.cs)
+		if (Target.Platform == UnrealTargetPlatform.Android)
+		{
+			string PluginPath = Utils.MakePathRelativeTo(ModuleDirectory, Target.RelativeEnginePath);
+			AdditionalPropertiesForReceipt.Add("AndroidPlugin", Path.Combine(PluginPath, "UPL_Android.xml"));
+		}
+
+2/4/2020
++ updated cgltf
++ updated UnrealImgui + imgui to newest version
+
+// ways to interface with references to data
+// for example: - joint holding mesh reference
+//              - node hierarchy (parent -> child relationship)
+//
+// 1) hold pointer
+//    + super fast
+//    - harder to keep safe; what happens when address changes because it was deleted and duplicated?
+// 2) name/id .. as string
+//    + easy 
+//    + serializes well
+//    - name conflicts
+//    - slower
+// 3) id/hash .. as guid/int
+//    + quicker
+//    - slower than pointers
+//    - messy serialized results (maybe use name when serializing?, see usd)
+//    - extra code
+// 4) tuple<id/hash/name, pointer>
+//    - more code, messier
+//    - more syncing necessary?
+//    + flexibility?
+// 5) direct in-memory, minimize pointers in structs
+//    + super save, functional friendly
+//    - memory requirements probably higher, if not optimized in large scenes (maybe could use instancing in mesh data to optimize)
+//    - slower, maybe a lot in large scenes
+//    - sometimes not possible; ex.: node hierachy will still be handled as references via (1/2/3) or (4) (parent node -> child node relationship)
+// 6) index-based using flat hierarchies (see gltf)
+//    + index maps to point in array
+//    - can easy brake when editing dm_scene a lot (need good implementation)
+//    = use fixed virtual memory pool and split into pages for node data, mesh data, ...
+//      each newly created node/mesh/animation/... maps to new space in virtual memory
+//      so no wrong indices ever, no compress for cleanup after a while (gc for dead objects, that are marked for del) and redraw/remap dm_scene
+//      -> custom space management neccessary, but kinda neat solution
+//      -> optimize() function could swiffel data for ideal caching access, cleanup waste
+//
+// enum handler_mode { use_address, use_index };
+// struct handler<T> { T* adr; uint32 index }; 
+// typedef mesh_handler handler<mesh>;
+// typedef node_handler handler<node>;
+// T* get<T>(dm_array<handle<T>>& arr, handler handle, handler_mode)
+// mesh* get_mesh(dm_array<mesh_handle>& meshes, uint index)
+// mesh* get_mesh(dm_array<mesh_handle>& meshes, dm_string name)
+// mesh* get_mesh(dm_array<mesh_handle>& meshes, ...)
+//
+// update_handler_indices(dm_scene& scene, dm_array<handle<T>>& arr);	// look, if indices still corect, otherwise update
+
+
+
+// ----
+// stm implementation
+// dm_handle* dm_stm_register_var(dm_var_type var_type);
+// dm_handle** dm_stm_register_var_array(dm_var_type type, uint32 num_of_elements);
+// dm_handle** dm_stm_register_var_map(dm_var_type key, dm_var_type values, uint32 num_of_elements);
+//
+//
+//struct dm_xxx_handle {
+//	enum struct dm_accessor_type : uint8 { read_only, write_only, read_write } accesor_type;
+//	enum struct dm_type_info : uint8 { stm_int, stm_float, stm_double, stm_node, stm_mesh, stm_texture, stm_material, stm_generic_struct } type; // stm_int_array,...?
+//	bool is_array{ false };
+//	size_t num_of_elements{ 0 };
+//	uint64 hash_id;
+//	void* payload{ nullptr };
+//	//void** payload_array{ nullptr };
+// };
+// think about fat-pointers (http://libcello.org/learn/a-fat-pointer-library)
+// before each pointer handle is the type saved, num of elements (if applicable), can probably be combined into 1 64bit var. - 8 bit for type info, 56 bit for num_of_elements
+// this is for native types (int, float, double, int_array, float_array, double_array, mesh, texture, material)
+//
+// case: custom datastructs
+// problem: typical datastructures are not just simple ints, doubles, ... but a mix of different vars
+//          therefore a solution for generic data structs has to exist
+//          for all native types the solution using simple metadata is sufficient, and 64 bit is more than enough to provide it
+//          not so for complex generic data structures
+// example:
+// struct car { int num_of_doors; int num_of_ps; float current_gas_levels; float max_gas_levels; string name; ... }
+// 
+// metadata here would be a lot bigger. now we can assume that where there is own-there are many.
+// so instead of packaging this up as a generic struct (AoS), we package it as a SoA.
+// this keeps the metadata smaller and neglectible.
+// 
+// dm_stm_register_struct_begin(dm_string("car"), num_of_elements)
+// dm_stm_register_struct_int(dm_string("num_of_doors", 4)
+// dm_stm_register_float_array("passengers_heights", )
+// dm_stm_register_reference_array("passenger", "passengers", 5);
+// dm_stm_register_int(...)
+// dm_stm_register_mesh(...)
+// dm_stm_register_double_array(...)
+// dm-stm_register_double(...)
+// dm_stm_register_struct_end()
+// 
+// dm_stm_int_handle dm_stm_register_int
+// dm_stm_float_handle dm_stm_register_float
+// dm_stm_double_handle dm_stm_register_double
+// dm_stm_char_handle dm_stm_register_char
+// dm_stm_string_handle dm_stm_register_string
+// dm_stm_int_array_handle dm_stm_register_int_array
+// dm_stm_float_array_handle dm_stm_register_float_array
+// dm_stm_double_array_handle dm_stm_register_double_array
+// 
+// native structs:
+// 
+// dm_node_handle dm_stm_register_node
+// dm_mesh_handle dm_stm_register_mesh
+// dm_instance_handle dm_stm_register_instance
+// dm_material_handle dm_stm_register_material
+// dm_texture_handle dm_stm_register_texture
+// 
+// dm_stm_release_node(dm_node_handle handle)
+// dm_stm_release_xxx(dm_xxx_handle handle)
